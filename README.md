@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="wavecan.svg" alt="wavecan_logo.svg" width="400" />
+  <img src="wavecan_logo.svg" alt="wavecan_logo.svg" width="400" />
 </p>
 
 # wavecan
