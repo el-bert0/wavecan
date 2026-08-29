@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 670 460">
+  <defs>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0033CC"/>
+      <stop offset="100%" stop-color="#00CCCC"/>
+    </linearGradient>
+  </defs>
+  <path d="M 50.0,250.0 L 135.0,250.0 L 135.0,180.0 L 157.5,150.0 L 180.0,160.0 L 180.0,280.0 L 202.5,300.0 L 225.0,290.0 L 225.0,110.0 L 247.5,100.0 L 270.0,110.0 L 270.0,370.0 L 270.0,400.0 L 292.5,410.0 L 315.0,380.0 L 315.0,60.0 L 337.5,50.0 L 360.0,70.0 L 360.0,330.0 L 382.5,340.0 L 405.0,320.0 L 405.0,130.0 L 405.0,110.0 L 427.5,100.0 L 450.0,120.0 L 450.0,280.0 L 450.0,290.0 L 472.5,300.0 L 495.0,280.0 L 495.0,170.0 L 517.5,160.0 L 540.0,180.0 L 540.0,250.0 L 620.0,250.0" fill="none" stroke="url(#waveGradient)" stroke-width="24" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="10"/>
+  <text x="335" y="500" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-size="90" font-weight="600" fill="url(#waveGradient)" letter-spacing="-2" style="stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Poppins, &quot;Segoe UI&quot;, Arial, sans-serif;font-size:90px;font-weight:600;text-anchor:middle;dominant-baseline:auto">wavecan</text>
+</svg>
